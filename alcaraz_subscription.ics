@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//GrupoGuznel//Alcaraz Feed//ES
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:Partidos de Carlos Alcaraz
+X-WR-CALNAME:Partidos de Carlos Alcaraz
+X-WR-TIMEZONE:Europe/Madrid
+BEGIN:VEVENT
+UID:86691a92-cbf5-46c8-8fec-1dc15c1db256@alcaraz.calendar
+DTSTAMP:20250827T081114Z
+SUMMARY:Carlos Alcaraz vs Mattia Bellucci — US Open (2ª ronda)
+DTSTART:20250826T230000Z
+DTEND:20250827T010000Z
+LOCATION:Arthur Ashe Stadium, New York
+DESCRIPTION:Canal en España: Movistar Plus+ (dial 7). Aviso automático. Actualizaremos si cambia el horario.
+END:VEVENT
+END:VCALENDAR
